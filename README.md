@@ -8,7 +8,7 @@ I am a second-year engineering student at the Holy Spirit University of Kaslik (
 
 I am looking for an opportunity where I can contribute to a software or engineering team, learn from experienced developers, and continue my education.
 
-**Code samples:** [JavaScript approval workflow](examples/approval-workflow.js) · [Python document ranking](examples/document_ranking.py)
+**Code samples:** [Java maintenance tracker](examples/MaintenanceTracker.java) · [JavaScript approval workflow](examples/approval-workflow.js) · [Python document ranking](examples/document_ranking.py)
 
 ## Education
 
@@ -34,6 +34,25 @@ Java is my strongest academic programming language. My university assignments ha
 One assignment involved a grid-based game with an abstract `Entity` class, `Player` and `Enemy` subclasses, and a `Position` class. It gave me practical experience with inheritance, class relationships, package organization, and separating responsibilities between objects.
 
 The original Java assignments are in university coursework rather than this public repository. The class names above describe the work I studied; the source has not been republished here.
+
+### Laboratory equipment maintenance tracker
+
+A supplemental Java practice example for an engineering laboratory. It models maintenance tasks and automatically lists due and overdue equipment, with the earliest due dates first.
+
+- Object-oriented classes, encapsulation, enums, collections, and Java date APIs.
+- Duplicate ID prevention, input validation, status transitions, and deterministic ordering.
+- 13 executable checks covering normal operation and error handling.
+
+**Source:** [MaintenanceTracker.java](examples/MaintenanceTracker.java)
+
+Run the fictional-data demonstration and checks using a JDK (Java 17 or newer):
+
+```bash
+java examples/MaintenanceTracker.java
+java examples/MaintenanceTracker.java --self-test
+```
+
+All 13 checks passed locally on December 18, 2026. This is a new practice example, not a university assignment or deployed maintenance system.
 
 ## Selected software projects
 
