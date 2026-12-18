@@ -1,4 +1,4 @@
-# Pierre Dany Lteif
+# Pierre Lteif
 
 **Electrical and Electronic Engineering student | Software engineering and Java**
 
@@ -14,7 +14,7 @@ I am looking for an opportunity where I can contribute to a software or engineer
 
 **Holy Spirit University of Kaslik (USEK)** — Bachelor of Engineering in Electrical and Electronic Engineering (in progress)
 
-First-year academic average: **90.8/100**.
+First-year academic average: **90.8/100 (A range on USEK’s 4.0 grading scale)**. Fall 2026 semester completed; degree in progress.
 
 | Relevant coursework | Areas studied |
 | --- | --- |
