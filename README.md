@@ -8,6 +8,8 @@ I am a second-year engineering student at the Holy Spirit University of Kaslik (
 
 I am looking for an opportunity where I can contribute to a software or engineering team, learn from experienced developers, and continue my education.
 
+**Code samples:** [JavaScript approval workflow](examples/approval-workflow.js) · [Python document ranking](examples/document_ranking.py)
+
 ## Education
 
 **Holy Spirit University of Kaslik (USEK)** — Bachelor of Engineering in Electrical and Electronic Engineering (in progress)
@@ -45,7 +47,15 @@ A local-first business software prototype for internal knowledge, project decisi
 - Management briefings, audit records, and fictional-data demonstrations.
 - Release validation: 51 recorded acceptance checks across the saved local release candidate, including separate installations, permission boundaries and recovery-related scenarios.
 
-The system is a prototype, not a claim of production customer deployments. A representative procurement workflow is available as runnable source below.
+The system is a prototype, not a claim of production customer deployments.
+
+**Source extract:** [document_ranking.py](examples/document_ranking.py) includes three keyword-ranking functions from the original 0.1.0 release and three fictional-data checks added for this portfolio. It illustrates tokenization, passage segmentation, normalized scoring, and abstaining when no relevant evidence is found.
+
+```bash
+python3 examples/document_ranking.py
+```
+
+All three checks passed locally on December 18, 2026. The extract is not the full application.
 
 ### Procurement approval workflow
 
