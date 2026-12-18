@@ -1,0 +1,38 @@
+name: Verify source samples
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Java maintenance tracker checks
+        run: java examples/MaintenanceTracker.java --self-test
+      - name: JavaScript approval workflow checks
+        run: node examples/approval-workflow.js
+      - name: Python document ranking checks
+        run: python3 examples/document_ranking.py
